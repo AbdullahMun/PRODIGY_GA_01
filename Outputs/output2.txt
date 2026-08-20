@@ -1,0 +1,5 @@
+Prompt:
+The history of
+
+Generated Output:
+The history of the cathedral is <unk> , with its earliest cathedral , the cathedral of St. Cecilia , being built in 1156 . It later became St. Cecilia 's basilica in 1188 . The church dates to the middle of the <unk> ' reign , as it was used as a residence for the friars and abbot of the monastery , and was a site for a pilgrimage to the Holy See in the early years of the 16th century . This place is now a convent in the chapel of St. Cecilia 's <unk> in the town of <unk> ; from this place the cathedral 's early history is considered to be <unk> . Although only a few have been discovered , it is thought that the cathedral was the oldest church in the world . The basilica dates to at least 1160 . It dates to the late 16th century , although the earliest known dates are that it was built by the friars of <unk> or <unk> of <unk> as well as the abbot of <unk> and the friars of <unk> , though there is no evidence that this date was extended to 1161 . Despite this , it is believed that some of the earliest church records on this site date to
